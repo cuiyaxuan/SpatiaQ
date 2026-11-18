@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+results/
+.matplotlib-cache/
+.numba-cache/
+submitted_jobs.txt
+

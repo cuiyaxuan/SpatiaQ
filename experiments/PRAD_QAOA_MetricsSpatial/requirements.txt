@@ -1,0 +1,14 @@
+# Training / evaluation environment (the existing "pipeline" env: Python 3.8, PyTorch 2.4.1)
+numpy
+pandas
+scipy
+scikit-learn
+scanpy
+anndata
+torch
+matplotlib
+
+# SpatiaQ itself (repository root; run pip from this folder).
+# This file is for building a NEW environment.  To add SpatiaQ to an existing environment without
+# touching its packages, skip this file and run:  python -m pip install --no-deps ../..
+../..

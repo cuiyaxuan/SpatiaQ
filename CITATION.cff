@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use SpatiaQ, please cite the article below."
+title: "SpatiaQ"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/cuiyaxuan/SpatiaQ"
+authors:
+  - family-names: Cui
+    given-names: Yaxuan
+keywords:
+  - spatial transcriptomics
+  - quantum machine learning
+  - QAOA
+  - QUBO
+  - cortical layer annotation
+preferred-citation:
+  type: article
+  title: "Hybrid quantum–classical learning maps cortical layers from sparse spatial transcriptomic annotations"
+  authors:
+    - family-names: Cui
+      given-names: Yaxuan
+  year: 2026

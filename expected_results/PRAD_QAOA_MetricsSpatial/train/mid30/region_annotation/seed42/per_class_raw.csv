@@ -1,0 +1,8 @@
+training_subset,label_key,seed,method,label,precision,recall,f1-score,support
+mid30,region_annotation,42,raw,Adipose tissue,0.09654561558901682,0.07271514342895263,0.08295281582952815,1499.0
+mid30,region_annotation,42,raw,Inflammatory cells,0.18846153846153846,0.3223684210526316,0.23786407766990292,152.0
+mid30,region_annotation,42,raw,Nerve,0.0,0.0,0.0,172.0
+mid30,region_annotation,42,raw,Normal prostate glands,0.6987053746567281,0.806831566548881,0.7488857118829366,11037.0
+mid30,region_annotation,42,raw,Normal prostate tissue,0.0,0.0,0.0,883.0
+mid30,region_annotation,42,raw,Prostate tumor,0.8491612379352982,0.9702269875910638,0.9056661335957682,94851.0
+mid30,region_annotation,42,raw,Unassigned,0.5634090329165603,0.20301581463773447,0.2984792159513349,21752.0

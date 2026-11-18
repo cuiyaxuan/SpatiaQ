@@ -1,0 +1,22 @@
+# run outputs and data (never commit)
+results/
+logs/
+submitted_jobs*.txt
+*.tmp
+*.h5ad
+*.pt
+*.npz
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.matplotlib-cache/
+.numba-cache/
+.pytest_cache/
+.uv-cache/
+.uv-python/
+.DS_Store
+# build artefacts (attach wheels to a GitHub Release instead of committing them)
+build/
+dist/
+*.egg-info/

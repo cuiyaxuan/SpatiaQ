@@ -1,0 +1,4 @@
+seed,dataset,lam,w2,lam_eff,k,tuned_on,tune_accuracy
+42,Replicate1,0.25,1.0,0.04,50,"Replicate2,Situ",0.8808578541582128
+42,Replicate2,0.25,1.0,0.04,50,"Replicate1,Situ",0.8898385652707654
+42,Situ,0.25,1.0,0.04,50,"Replicate1,Replicate2",0.8912560078176416

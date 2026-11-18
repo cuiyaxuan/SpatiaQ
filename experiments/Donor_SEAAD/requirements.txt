@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+anndata
+scanpy
+matplotlib
+torch
+h5py
+
+# SpatiaQ itself (repository root; run pip from this folder).
+# This file is for building a NEW environment.  To add SpatiaQ to an existing environment without
+# touching its packages, skip this file and run:  python -m pip install --no-deps ../..
+../..
